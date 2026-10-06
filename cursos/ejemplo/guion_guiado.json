@@ -1,0 +1,72 @@
+{
+  "curso": "ejemplo",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "nota_general": "Panel Principal SESAECH",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 0.20,
+          "nota": "Vista completa: intro del sistema"
+        },
+        {
+          "tipo": "recuadro",
+          "x_pct": 0.203, "y_pct": 0.277,
+          "w_pct": 0.498, "h_pct": 0.204,
+          "duracion_relativa": 0.35,
+          "nota": "Encuadra los 4 modulos: Usuarios, Encuestas, Estadisticas, Configuracion"
+        },
+        {
+          "tipo": "zoom",
+          "cx_pct": 0.452, "cy_pct": 0.378,
+          "w_pct": 0.55, "h_pct": 0.28,
+          "con_recuadro": true,
+          "duracion_relativa": 0.25,
+          "nota": "Acercar para leer el nombre y descripcion de cada modulo"
+        },
+        {
+          "tipo": "recuadro",
+          "x_pct": 0.203, "y_pct": 0.502,
+          "w_pct": 0.498, "h_pct": 0.250,
+          "duracion_relativa": 0.20,
+          "nota": "Seccion Actividad Reciente"
+        }
+      ]
+    },
+    {
+      "imagen": "02.png",
+      "nota_general": "Gestion de Encuestas",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 0.22,
+          "nota": "Vista completa: introduccion a la pantalla de encuestas"
+        },
+        {
+          "tipo": "recuadro",
+          "x_pct": 0.204, "y_pct": 0.371,
+          "w_pct": 0.499, "h_pct": 0.260,
+          "duracion_relativa": 0.34,
+          "nota": "Tabla con las 3 encuestas activas"
+        },
+        {
+          "tipo": "zoom",
+          "cx_pct": 0.452, "cy_pct": 0.510,
+          "w_pct": 0.65, "h_pct": 0.38,
+          "con_recuadro": false,
+          "duracion_relativa": 0.16,
+          "nota": "Acercar filas: titulo, estado, canal, fechas, acciones"
+        },
+        {
+          "tipo": "zoom",
+          "cx_pct": 0.700, "cy_pct": 0.226,
+          "w_pct": 0.42, "h_pct": 0.22,
+          "con_recuadro": true,
+          "duracion_relativa": 0.28,
+          "nota": "Zoom con recuadro en boton Nueva Encuesta"
+        }
+      ]
+    }
+  ]
+}

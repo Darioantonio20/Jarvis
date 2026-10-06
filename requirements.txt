@@ -1,0 +1,4 @@
+edge-tts>=7.0.2
+anthropic>=0.49.0
+pillow>=10.0.0
+python-dotenv>=1.0.0

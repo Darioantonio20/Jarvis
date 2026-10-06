@@ -1,0 +1,15 @@
+{
+  "curso": "ejemplo",
+  "contexto": "Tutorial del Panel Administrativo SESAECH - Sistema Anticorrupción del Estado de Chiapas",
+  "voz": "es-MX-DaliaNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "Bienvenidos al Panel Administrativo del SESAECH, la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas. Desde esta pantalla principal puedes acceder a los cuatro módulos del sistema: Usuarios, Encuestas, Estadísticas y Configuración. Simplemente haz clic en el módulo que necesitas para comenzar a trabajar. En la sección de Actividad Reciente, el sistema te mostrará un registro de los últimos cambios realizados."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "En el módulo de Gestión de Encuestas puedes diseñar, publicar y dar seguimiento a todas las encuestas del sistema. Actualmente se muestran tres encuestas activas sobre la percepción de la corrupción en Chiapas: dos disponibles por web y una por aplicación móvil dirigida a comunidades indígenas. Para crear una nueva encuesta, haz clic en el botón Nueva Encuesta en la parte superior derecha. También puedes importar encuestas desde un archivo CSV o buscar encuestas existentes por título o descripción."
+    }
+  ]
+}
