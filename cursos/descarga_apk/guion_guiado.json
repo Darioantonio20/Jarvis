@@ -1,0 +1,28 @@
+{
+  "curso": "descarga_apk",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.3 },
+        { "tipo": "recuadro", "x_pct": 0.22, "y_pct": 0.04, "w_pct": 0.57, "h_pct": 0.08, "duracion_relativa": 0.35 },
+        { "tipo": "zoom", "cx_pct": 0.50, "cy_pct": 0.09, "w_pct": 0.60, "h_pct": 0.16, "con_recuadro": true, "duracion_relativa": 0.35 }
+      ]
+    },
+    {
+      "imagen": "02.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.3 },
+        { "tipo": "recuadro", "x_pct": 0.39, "y_pct": 0.49, "w_pct": 0.22, "h_pct": 0.16, "duracion_relativa": 0.3 },
+        { "tipo": "zoom", "cx_pct": 0.50, "cy_pct": 0.605, "w_pct": 0.20, "h_pct": 0.12, "con_recuadro": true, "duracion_relativa": 0.4 }
+      ]
+    },
+    {
+      "imagen": "03.png",
+      "secuencias": [
+        { "tipo": "recuadro", "x_pct": 0.39, "y_pct": 0.17, "w_pct": 0.23, "h_pct": 0.17, "duracion_relativa": 0.4 },
+        { "tipo": "zoom", "cx_pct": 0.446, "cy_pct": 0.316, "w_pct": 0.22, "h_pct": 0.10, "con_recuadro": true, "duracion_relativa": 0.6 }
+      ]
+    }
+  ]
+}

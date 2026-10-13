@@ -61,7 +61,8 @@ python pipeline.py <curso> --solo-video
 
 ## Video guiado: tipos de secuencia (guion_guiado.json)
 Claude Code crea `guion_guiado.json` mirando las imágenes y estimando coordenadas.
-Porcentajes relativos a las dimensiones originales de cada imagen.
+Porcentajes relativos a las dimensiones originales de cada imagen,
+escritos como FRACCION 0-1 (ej. 0.25 = 25%), nunca como 0-100.
 
 | tipo | descripción | campos requeridos |
 |------|-------------|-------------------|

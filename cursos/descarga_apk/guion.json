@@ -1,0 +1,19 @@
+{
+  "curso": "descarga_apk",
+  "contexto": "Como descargar la app de encuestas (archivo APK) desde una liga de Google Drive usando el navegador.",
+  "voz": "es-MX-DaliaNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "Hola, en este video te enseñamos a descargar la aplicación de encuestas. Primero, copia la liga de Google Drive que te compartimos, abre tu navegador y pégala en la barra de direcciones, aquí arriba. Después presiona la tecla Enter para abrir la página."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "Se abrirá la página de Google Drive con el archivo app encuestas punto APK. Verás el mensaje: no hay ninguna vista previa disponible; eso es normal, no te preocupes. Haz clic en el botón azul que dice Descargar."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "Google Drive te mostrará un aviso que dice que el archivo es demasiado grande para analizarlo en busca de virus. Esto aparece siempre con este tipo de archivos, así que es seguro continuar. Haz clic en el botón Descargar de todos modos, espera a que termine la descarga y luego abre el archivo para instalar la aplicación."
+    }
+  ]
+}

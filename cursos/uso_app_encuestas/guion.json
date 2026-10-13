@@ -1,0 +1,47 @@
+{
+  "curso": "uso_app_encuestas",
+  "contexto": "Manual de usuario de la app movil Encuestas Chiapas (SESAECH) para el personal encuestador: inicio de sesion, encuestas asignadas, llenado, tipos de preguntas, sincronizacion, estados y perfil.",
+  "voz": "es-MX-DaliaNeural",
+  "slides": [
+    {
+      "imagen": "00.png",
+      "texto": "Hola, bienvenidos y bienvenidas. La Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas les presenta el manual de usuario de la aplicación móvil Encuestas Chiapas, una guía para el personal encuestador. En este video aprenderán, paso a paso, cómo utilizar la aplicación en su trabajo de campo."
+    },
+    {
+      "imagen": "01.png",
+      "texto": "Comencemos con el inicio de sesión. Para entrar, escribe tu correo institucional en el primer campo y tu contraseña en el segundo; puedes tocar el icono del ojo para revisar que la escribiste bien. Después pulsa el botón Iniciar sesión. Si tienes problemas para ingresar, comunícate con tu coordinador de campo."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "Al entrar verás la pantalla principal con tus encuestas asignadas. Arriba tienes cinco tarjetas para filtrar: Todas, Pendientes, Borradores, Enviadas y No enviadas. También puedes usar la barra de búsqueda para encontrar una encuesta por su nombre o clave."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "Para aplicar una encuesta, selecciona su tarjeta y pulsa Iniciar encuesta, o Continuar llenado si es un borrador. Verás el detalle de la encuesta con sus secciones; pulsa Llenar encuesta. La primera vez, la aplicación te pedirá permiso de ubicación: elige Mientras se usa la app."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Antes de comenzar, debes capturar la CURP de la persona encuestada, que es obligatoria, y marcar la casilla de aceptación del aviso de privacidad. Luego responde cada sección y avanza con el botón Siguiente. Tus respuestas se guardan automáticamente. Al terminar, pulsa Enviar encuesta y verás la confirmación de encuesta enviada."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "En las encuestas encontrarás distintos tipos de preguntas: de opción única, de opción múltiple, de texto corto y largo, numéricas, de fecha y de escala. Las preguntas con asterisco rojo son obligatorias; si te falta alguna, la aplicación te mostrará la lista y te llevará directo a ella para completarla."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "Si no tienes internet, no te preocupes: la encuesta queda guardada en tu teléfono y se enviará sola cuando regrese la señal. También puedes entrar al Centro de Sincronización, en la barra inferior, y pulsar Sincronizar ahora para enviar tus encuestas pendientes. Cuando todo esté enviado, verás el mensaje Todo al día."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "Cada encuesta muestra una etiqueta con su estado. Borrador, si la empezaste pero no la terminaste. Pendiente o Asignada, si no la has iniciado o espera conexión para enviarse. Enviando, mientras se transmite. Enviada, cuando el servidor la recibió. Y No enviada, si hubo un problema; en ese caso pulsa el botón de reintento."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "Por último, en el icono Perfil de la barra inferior puedes consultar tu nombre, tu correo y el número de encuestas que has enviado. Ahí también está el botón Cerrar sesión, que solo funciona cuando tienes conexión a internet."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "La Dirección de Sistemas Electrónicos y Plataforma Digital agradece al personal encuestador su profesionalismo y compromiso en el uso de las tecnologías institucionales. Su trabajo en campo es fundamental para la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas, en beneficio de la ciudadanía. Muchas gracias."
+    }
+  ]
+}

@@ -54,8 +54,9 @@ def escalar_a_1080p(img: Image.Image):
     Escala la imagen para que quepa en 1920x1080 (letterbox negro).
     Devuelve (canvas_1080p, offset_x, offset_y, ancho_escalado, alto_escalado).
     """
-    copia = img.copy().convert("RGB")
-    copia.thumbnail((ANCHO, ALTO), Image.LANCZOS)
+    escala = min(ANCHO / img.width, ALTO / img.height)   # agranda o reduce
+    copia = img.convert("RGB").resize(
+        (round(img.width * escala), round(img.height * escala)), Image.LANCZOS)
     canvas = Image.new("RGB", (ANCHO, ALTO), (0, 0, 0))
     ox = (ANCHO - copia.width) // 2
     oy = (ALTO  - copia.height) // 2

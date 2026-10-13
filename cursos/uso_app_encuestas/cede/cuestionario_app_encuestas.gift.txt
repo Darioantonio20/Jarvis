@@ -1,0 +1,53 @@
+// Cuestionario: Uso de la app Encuestas Chiapas
+// Formato GIFT para Moodle (Banco de preguntas > Importar > GIFT)
+// 10 preguntas sencillas, 1 punto cada una.
+
+$CATEGORY: $course$/App Encuestas Chiapas
+
+::P01 Descarga::¿Dónde se descarga la aplicación Encuestas Chiapas?{
+=En la liga de Google Drive que me comparte mi coordinación
+~En la tienda de Play Store buscando cualquier app de encuestas
+~En la página de Facebook de la Secretaría
+}
+
+::P02 Aviso de Drive::Al descargar, Google Drive muestra un aviso diciendo que no pudo revisar el archivo. ¿Qué debes hacer?{
+=Dar clic en "Descargar de todos modos"
+~Cancelar la descarga
+~Cerrar el navegador
+}
+
+::P03 Entrar::¿Qué necesito para entrar a la aplicación?{
+=Mi correo institucional y mi contraseña
+~Mi número de teléfono
+~Mi nombre completo
+}
+
+::P04 Problemas para entrar::Si no puedo entrar o se me olvidó la contraseña, ¿qué hago?{
+=Le aviso a mi coordinador de campo
+~Creo una cuenta nueva
+~Uso la cuenta de un compañero
+}
+
+::P05 Ubicación::Cuando la aplicación pide permiso para usar la ubicación, ¿qué opción elijo?{
+=Mientras se usa la app
+~No permitir
+~Ignorar el mensaje
+}
+
+::P06 CURP::Antes de comenzar la encuesta, se debe capturar la CURP de la persona encuestada.{TRUE}
+
+::P07 Sin internet::Si estoy en un lugar sin internet, ¿qué pasa con la encuesta que llené?{
+=Se guarda en el teléfono y se envía sola cuando regrese la señal
+~Se pierde y tengo que volver a hacerla
+~No me deja llenar la encuesta
+}
+
+::P08 Obligatorias::Las preguntas que tienen un asterisco rojo (*) son obligatorias.{TRUE}
+
+::P09 Borrador::Si empecé una encuesta pero no la terminé, ¿cómo aparece en la aplicación?{
+=Como "Borrador"
+~Como "Enviada"
+~Desaparece de la lista
+}
+
+::P10 Cerrar sesión::Puedo cerrar sesión aunque no tenga internet.{FALSE}

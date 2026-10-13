@@ -1,0 +1,78 @@
+{
+  "curso": "uso_app_encuestas",
+  "slides": [
+    {
+      "imagen": "00.png",
+      "secuencias": [ { "tipo": "full", "duracion_relativa": 1.0 } ]
+    },
+    {
+      "imagen": "01.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.25 },
+        { "tipo": "recuadro", "x_pct": 0.35, "y_pct": 0.27, "w_pct": 0.30, "h_pct": 0.15, "duracion_relativa": 0.4 },
+        { "tipo": "recuadro", "x_pct": 0.35, "y_pct": 0.425, "w_pct": 0.30, "h_pct": 0.065, "duracion_relativa": 0.35 }
+      ]
+    },
+    {
+      "imagen": "02.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.2 },
+        { "tipo": "recuadro", "x_pct": 0.40, "y_pct": 0.38, "w_pct": 0.56, "h_pct": 0.13, "duracion_relativa": 0.5 },
+        { "tipo": "recuadro", "x_pct": 0.12, "y_pct": 0.17, "w_pct": 0.25, "h_pct": 0.045, "duracion_relativa": 0.3 }
+      ]
+    },
+    {
+      "imagen": "03.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.15 },
+        { "tipo": "recuadro", "x_pct": 0.04, "y_pct": 0.43, "w_pct": 0.225, "h_pct": 0.20, "duracion_relativa": 0.3 },
+        { "tipo": "recuadro", "x_pct": 0.375, "y_pct": 0.80, "w_pct": 0.225, "h_pct": 0.105, "duracion_relativa": 0.25 },
+        { "tipo": "recuadro", "x_pct": 0.73, "y_pct": 0.64, "w_pct": 0.185, "h_pct": 0.06, "duracion_relativa": 0.3 }
+      ]
+    },
+    {
+      "imagen": "04.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.1 },
+        { "tipo": "recuadro", "x_pct": 0.057, "y_pct": 0.393, "w_pct": 0.22, "h_pct": 0.084, "duracion_relativa": 0.35 },
+        { "tipo": "recuadro", "x_pct": 0.419, "y_pct": 0.64, "w_pct": 0.187, "h_pct": 0.072, "duracion_relativa": 0.3 },
+        { "tipo": "recuadro", "x_pct": 0.728, "y_pct": 0.479, "w_pct": 0.222, "h_pct": 0.07, "duracion_relativa": 0.25 }
+      ]
+    },
+    {
+      "imagen": "05.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.3 },
+        { "tipo": "recuadro", "x_pct": 0.01, "y_pct": 0.31, "w_pct": 0.955, "h_pct": 0.67, "duracion_relativa": 0.7 }
+      ]
+    },
+    {
+      "imagen": "06.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.2 },
+        { "tipo": "recuadro", "x_pct": 0.285, "y_pct": 0.28, "w_pct": 0.195, "h_pct": 0.62, "duracion_relativa": 0.3 },
+        { "tipo": "recuadro", "x_pct": 0.51, "y_pct": 0.455, "w_pct": 0.185, "h_pct": 0.09, "duracion_relativa": 0.25 },
+        { "tipo": "recuadro", "x_pct": 0.725, "y_pct": 0.30, "w_pct": 0.19, "h_pct": 0.24, "duracion_relativa": 0.25 }
+      ]
+    },
+    {
+      "imagen": "07.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.2 },
+        { "tipo": "recuadro", "x_pct": 0.01, "y_pct": 0.39, "w_pct": 0.95, "h_pct": 0.58, "duracion_relativa": 0.8 }
+      ]
+    },
+    {
+      "imagen": "08.png",
+      "secuencias": [
+        { "tipo": "full", "duracion_relativa": 0.25 },
+        { "tipo": "recuadro", "x_pct": 0.41, "y_pct": 0.465, "w_pct": 0.18, "h_pct": 0.22, "duracion_relativa": 0.4 },
+        { "tipo": "recuadro", "x_pct": 0.41, "y_pct": 0.685, "w_pct": 0.18, "h_pct": 0.05, "duracion_relativa": 0.35 }
+      ]
+    },
+    {
+      "imagen": "09.png",
+      "secuencias": [ { "tipo": "full", "duracion_relativa": 1.0 } ]
+    }
+  ]
+}
