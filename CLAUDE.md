@@ -59,6 +59,40 @@ python pipeline.py <curso> --solo-voz
 python pipeline.py <curso> --solo-video
 ```
 
+## Formato del video (desktop / movil-TikTok) y presentador animado
+Opciones de `--guiado` (codigo en `scripts/estilo_video.py`, todo gratis y local):
+```bash
+# Horizontal 1920x1080 (por defecto)
+python pipeline.py <curso> --guiado
+# Vertical 1080x1920 estilo TikTok/Reels: fondo difuminado + subtitulos grandes
+python pipeline.py <curso> --guiado --formato movil
+# Con presentador: foto de la persona en un circulo que se mueve con la voz
+python pipeline.py <curso> --guiado --formato movil --avatar ruta/foto.png
+# Subtitulos: por defecto solo en movil; forzar con --subtitulos o quitar con --sin-subtitulos
+```
+- Salida: `video/<curso>_guiado.mp4` (desktop) o `video/<curso>_movil.mp4`; con avatar se agrega `_avatar`.
+- Los subtitulos salen del `texto` de `guion.json`, repartidos en frases cortas.
+- Si no existe `guion_guiado.json`, se usa `guion.json` mostrando cada imagen completa.
+- El avatar NO mueve la boca (no hay IA de lip-sync: la GPU de esta PC, Quadro P620 2 GB,
+  no alcanza). Solo late, sube y se balancea con el volumen de la voz.
+- Usar solo fotos de personas que dieron su permiso.
+- Desktop con avatar: la imagen se reduce a la izquierda y el avatar ocupa una franja a la derecha.
+
+## Clip de cierre (SIEMPRE al final)
+Todo video guiado termina con el clip institucional de `C:\Jarvis\Clip Fin Videos`:
+el archivo que dice `VERTICAL` para `--formato movil` y `HORIZONTAL` para desktop.
+Se agrega solo; para omitirlo usar `--sin-cierre`.
+
+## Voces
+- `voz` en guion.json: `es-MX-DaliaNeural` (mujer) o `es-MX-JorgeNeural` (hombre).
+- Si edge-tts no conecta (en la red de la oficina falla el certificado SSL), se usa
+  la voz de Windows equivalente: Raul (hombre) o Sabina (mujer), via `scripts/tts_windows.ps1`.
+
+## Presentaciones .pptx
+Para hacer videos desde un PowerPoint: exportar diapositivas a PNG 1920x1080 y su texto
+con PowerPoint (COM, instalado en esta PC); elegir las diapositivas, copiarlas a
+`cursos/<curso>/imagenes/` y escribir guion.json.
+
 ## Video guiado: tipos de secuencia (guion_guiado.json)
 Claude Code crea `guion_guiado.json` mirando las imágenes y estimando coordenadas.
 Porcentajes relativos a las dimensiones originales de cada imagen,

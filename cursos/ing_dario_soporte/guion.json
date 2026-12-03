@@ -1,0 +1,63 @@
+{
+  "curso": "ing_dario_soporte",
+  "contexto": "Presentacion del Departamento de Soporte y Sistemas Electronicos de la SESAECH, a cargo del Ing. Dario Antonio Gutierrez Alvarez: funciones, forma de trabajo, equipo y sus 8 sistemas internos.",
+  "voz": "es-MX-JorgeNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "Hola, bienvenidos y bienvenidas. Soy el ingeniero Darío Antonio Gutiérrez Álvarez, jefe del Departamento de Soporte y Sistemas Electrónicos de la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas. Hoy les cuento qué hacemos y qué sistemas mantenemos en línea."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "Nuestro departamento brinda soporte técnico a los usuarios, mantiene actualizados los portales y realiza el mantenimiento preventivo y correctivo de equipos y sistemas. También desarrollamos sistemas propios, somos agente certificador de la firma electrónica interna, cuidamos la red y el WiFi, y gestionamos licencias y proveedores."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "Desarrollamos y mantenemos ocho sistemas internos para el trabajo diario de la Secretaría: el Portal principal, CEDE, PAS, Inventario, Encuestas, la App de Encuestas, Jarvis y OVA. Se los presento uno por uno."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "¿Cómo atendemos un problema? Primero, el usuario levanta un ticket en PAS. Después revisamos qué está fallando, lo solucionamos, y al final damos seguimiento para confirmar que todo funcione bien."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "Trabajamos en dos frentes. El mantenimiento preventivo, antes de que algo falle: respaldos, actualizaciones de seguridad y revisión de servidores y de la red. Y el correctivo, cuando algo falla: atendemos reportes, restablecemos páginas, recuperamos información y reconectamos el internet."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "En el equipo me acompaña el ingeniero Armando de Jesús Arizmendis Nucamendi, pieza esencial del departamento. Él atiende el mantenimiento de los equipos, los tickets de soporte, la instalación de programas y la conectividad."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "El primer sistema es el Portal principal: la página oficial de la SESAECH. Desde su propio panel publicamos noticias, transparencia y denuncias, y damos acceso a todos los sistemas, siempre actualizado."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "CEDE es nuestra plataforma de cursos en línea, con videos y cuestionarios. Así cada persona aprende a usar los sistemas a su propio ritmo y obtiene su constancia, mientras los administradores ven su avance."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "PAS, Asistencia y Soporte, es donde se pide ayuda técnica con un ticket. Cada solicitud queda registrada, el usuario recibe avisos por correo, y los administradores le dan seguimiento hasta resolverla."
+    },
+    {
+      "imagen": "10.png",
+      "texto": "Inventario controla los insumos de oficina: cuánto hay, quién pide y qué falta. Avisa cuando algo está por agotarse y genera vales de salida y reportes en PDF, Excel o Word."
+    },
+    {
+      "imagen": "11.png",
+      "texto": "Encuestas permite crear encuestas, recibir respuestas y mostrar estadísticas, reportes y un mapa con la ubicación de las respuestas, para tomar mejores decisiones."
+    },
+    {
+      "imagen": "12.png",
+      "texto": "La App de Encuestas sirve para levantar encuestas en campo, incluso sin internet. Las respuestas se guardan en el celular y se envían solas cuando regresa la señal."
+    },
+    {
+      "imagen": "13.png",
+      "texto": "Jarvis es nuestra herramienta interna con inteligencia artificial que convierte imágenes en videos narrados, como este que están viendo. Con ella alimentamos los cursos del CEDE sin grabar ni editar a mano."
+    },
+    {
+      "imagen": "14.png",
+      "texto": "Y por último OVA, un sistema de formularios, todavía en desarrollo, para reunir en un solo lugar la información que hoy llega por distintos medios. Gracias por acompañarme. Estamos para servirles."
+    }
+  ]
+}

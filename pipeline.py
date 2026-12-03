@@ -14,6 +14,12 @@ Opciones:
     --solo-video    Solo arma el video (requiere imagenes y audios)
     --desde-guion   Salta la generación del guion, usa el guion.json existente
     --guiado        Genera video con recuadros/zoom usando guion_guiado.json
+
+Opciones del video guiado:
+    --formato desktop|movil   Horizontal 1920x1080 (defecto) o vertical 1080x1920 (TikTok)
+    --subtitulos / --sin-subtitulos   Subtitulos grandes (por defecto solo en movil)
+    --avatar <foto>           Foto de la persona que presenta, animada con la voz
+    --sin-cierre              No agregar el clip de cierre (por defecto siempre se agrega)
 """
 
 import sys
@@ -45,6 +51,15 @@ def main():
     grupo.add_argument("--guiado", action="store_true",
                        help="Video con recuadros/zoom usando guion_guiado.json")
 
+    parser.add_argument("--formato", choices=["desktop", "movil"], default="desktop",
+                        help="desktop (1920x1080) o movil (1080x1920, estilo TikTok)")
+    sub = parser.add_mutually_exclusive_group()
+    sub.add_argument("--subtitulos", dest="subtitulos", action="store_true", default=None)
+    sub.add_argument("--sin-subtitulos", dest="subtitulos", action="store_false")
+    parser.add_argument("--avatar", help="Foto de la persona que presenta el video")
+    parser.add_argument("--sin-cierre", action="store_true",
+                        help="No agregar el clip institucional de 'Clip Fin Videos' al final")
+
     args = parser.parse_args()
 
     print(f"\n{'='*50}")
@@ -73,9 +88,10 @@ def main():
         print("[Paso 1/2] Generando voz (si falta)...")
         generar_voz(args.curso)
         print("\n[Paso 2/2] Armando video guiado (recuadros + zoom)...")
-        armar_video_guiado(args.curso)
+        ruta = armar_video_guiado(args.curso, args.formato, args.subtitulos, args.avatar,
+                                  cierre=not args.sin_cierre)
         print(f"\n{'='*50}")
-        print(f"  Video: cursos/{args.curso}/video/{args.curso}_guiado.mp4")
+        print(f"  Video: {ruta.as_posix()}")
         print(f"{'='*50}\n")
 
     else:
