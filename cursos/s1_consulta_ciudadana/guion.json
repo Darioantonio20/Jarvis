@@ -1,0 +1,27 @@
+{
+  "curso": "s1_consulta_ciudadana",
+  "contexto": "Video informativo sobre el S1 (declaraciones patrimoniales y de intereses) del Sistema Electronico Estatal de Chiapas: que es, las tres herramientas para presentar declaraciones y donde consultar la informacion publica.",
+  "voz": "en-US-AndrewMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que puedes consultar información de las declaraciones de las personas servidoras públicas de Chiapas? Te presentamos el S1: Declaraciones patrimoniales y de intereses."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El S1 es una herramienta del Sistema Electrónico Estatal que reúne la información de las declaraciones patrimoniales y de intereses de las personas servidoras públicas de Chiapas. En el patrimonio se registran los bienes e ingresos declarados, y en los intereses, las actividades o vínculos que podrían generar un conflicto de interés. La consulta muestra únicamente la información que puede hacerse pública."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "Para presentar y gestionar las declaraciones existen tres herramientas. Con DeclaraFácil PI Portable se llena la declaración, incluso sin internet. Con DeclaraFácil PI Firma se firma y se envía por internet. Y en Declaramun PI, el área de control del municipio revisa y envía las declaraciones a la SESAECH."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Veamos un ejemplo. Ana empieza a trabajar en un ayuntamiento y llena su declaración de inicio en DeclaraFácil PI Portable. Después usa DeclaraFácil PI Firma para firmarla y enviarla al área de control del ayuntamiento. Finalmente, el área de control verifica la información en Declaramun PI y la envía a la SESAECH."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Dónde puedes consultar esta información? En el Sistema Electrónico Estatal. Abre el buscador, o escanea el código QR, y consulta la información pública disponible. La transparencia también es tarea de todos."
+    }
+  ]
+}

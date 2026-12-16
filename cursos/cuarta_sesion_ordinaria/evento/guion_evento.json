@@ -1,0 +1,42 @@
+{
+  "voz": "es-US-AlonsoNeural",
+  "audios": [
+    {
+      "archivo": "01_llamadas/1_primera_llamada.mp3",
+      "texto": "Muy buenos días. Les damos la primera llamada, primera llamada, para dar inicio a la Cuarta Sesión Ordinaria de Trabajo del Consejo Consultivo. Les pedimos amablemente ir tomando sus lugares."
+    },
+    {
+      "archivo": "01_llamadas/2_segunda_llamada.mp3",
+      "texto": "Segunda llamada, segunda llamada. La sesión está por comenzar. Les solicitamos ocupar sus lugares y poner sus teléfonos celulares en modo silencio."
+    },
+    {
+      "archivo": "01_llamadas/3_tercera_llamada.mp3",
+      "texto": "Tercera llamada, tercera llamada. Comenzamos."
+    },
+    {
+      "archivo": "02_introduccion/introduccion.mp3",
+      "texto": "Muy buenos días a todas y a todos. Sean bienvenidas y bienvenidos a la Cuarta Sesión Ordinaria de Trabajo del Consejo Consultivo para la Implementación, Seguimiento y Evaluación de la Política Estatal Anticorrupción. Esta sesión se lleva a cabo hoy, ocho de diciembre de dos mil veintiséis, a partir de las nueve de la mañana, aquí en el Salón Montebello del Centro de Convenciones y Polyforum Chiapas, con una duración aproximada de dos horas. Agradecemos sinceramente su presencia. A continuación, daremos inicio con el orden del día."
+    },
+    {
+      "archivo": "03_orden_del_dia/1_bienvenida.mp3",
+      "texto": "Como primera actividad, tenemos la bienvenida a cargo del doctor Humberto Montesinos Ruiz, Consejero Presidente del Sistema Anticorrupción del Estado de Chiapas."
+    },
+    {
+      "archivo": "03_orden_del_dia/2_mensaje.mp3",
+      "texto": "Como segunda actividad, tenemos el mensaje a cargo del maestro Roberto Carlos López Jiménez, Encargado del Despacho de la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas."
+    },
+    {
+      "archivo": "03_orden_del_dia/3_presentacion_trabajos.mp3",
+      "texto": "Como tercera actividad, tenemos la presentación de los trabajos realizados por la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas, a cargo de la licenciada Olivia Yoana Burgos Valdez, Directora de Vinculación y Políticas Públicas.",
+      "nota": "Johana se escribe 'Yoana' para que la voz lo pronuncie correctamente"
+    },
+    {
+      "archivo": "03_orden_del_dia/4_asuntos_generales.mp3",
+      "texto": "Como cuarta actividad, pasamos a los asuntos generales."
+    },
+    {
+      "archivo": "03_orden_del_dia/5_cierre_y_firma.mp3",
+      "texto": "Y como quinta y última actividad, procedemos al cierre de la reunión de trabajo y a la firma del acta. Muchas gracias a todas y a todos por su participación."
+    }
+  ]
+}

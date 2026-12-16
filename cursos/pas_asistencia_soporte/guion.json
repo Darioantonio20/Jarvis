@@ -1,0 +1,63 @@
+{
+  "curso": "pas_asistencia_soporte",
+  "contexto": "Video del PAS (Plataforma de Asistencia y Soporte) de la SESAECH: que es, como entrar, como levantar un ticket, sus cuatro estados y donde pedir soporte.",
+  "voz": "en-US-AndrewMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que puedes pedir asistencia y soporte técnico desde una sola plataforma? Te presentamos el PAS: la Plataforma de Asistencia y Soporte de la SESAECH."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El PAS es la plataforma para pedir asistencia y soporte técnico a la Dirección de Sistemas Electrónicos y Plataforma Digital, y dar seguimiento a cada solicitud. Con él puedes solicitar ayuda levantando un ticket, y dar seguimiento consultando su estatus y su bitácora. Cada solicitud queda registrada con su folio y su historial."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "Para comenzar, entra a pas punto sesaech punto gob punto mx e inicia sesión con tu correo institucional y la contraseña que te llegó por correo. La primera vez, el sistema te pedirá completar tus datos y cambiar tu contraseña por una personal y segura."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Al entrar verás el Tablero de actividad, con el resumen de tus reportes: cuántos están abiertos, en proceso y resueltos, y tu actividad reciente. Desde el menú de la izquierda también puedes ver tus tickets o crear uno nuevo."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Cómo se levanta un ticket? Es muy sencillo, en tres pasos: crear, atender y confirmar. Te lo mostramos con un ejemplo."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "Da clic en Nuevo ticket. Elige el área o departamento al que va dirigida tu solicitud, escribe un asunto claro, por ejemplo: la impresora no enciende, y selecciona la prioridad: baja, media, alta o crítica, según la urgencia."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "Después describe qué pasa, desde cuándo y qué has intentado. Mientras más claro sea tu mensaje, más rápido podrá ayudarte el especialista. Si el problema es de un equipo, puedes agregar sus datos, como el número de inventario, la marca y el modelo."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "Si hace falta, puedes adjuntar imágenes o documentos que ayuden a entender el problema. Cuando todo esté listo, da clic en Enviar ticket."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "Listo. El sistema confirma que el ticket se creó correctamente, y lo verás en Mis tickets con su folio y su prioridad."
+    },
+    {
+      "imagen": "10.png",
+      "texto": "Cada ticket pasa por cuatro estados. Abierto: tu solicitud fue recibida y espera a que un especialista la tome. En proceso: un especialista ya está trabajando en ella. Resuelto: ya hay una solución y solo falta tu visto bueno. Y cerrado: confirmaste la solución y el ticket ya no admite cambios."
+    },
+    {
+      "imagen": "11.png",
+      "texto": "Cuando un especialista toma tu ticket, pasa a En proceso. Cada cambio queda registrado en la bitácora, con fecha y hora, para que siempre sepas en qué va tu solicitud."
+    },
+    {
+      "imagen": "12.png",
+      "texto": "Cuando el especialista termina, el ticket pasa a Resuelto y la plataforma te pregunta si se solucionó. Si quedó resuelto, eliges Sí, cerrar ticket. Si no, eliges No, sigue el problema, y el ticket regresa a En proceso."
+    },
+    {
+      "imagen": "13.png",
+      "texto": "Además, en el Mural de actividad puedes consultar todos los tickets levantados en la plataforma: cuántos hay en total, cuántos están abiertos, en proceso, resueltos o cerrados."
+    },
+    {
+      "imagen": "14.png",
+      "texto": "¿Dónde puedes pedir soporte? En el PAS de la SESAECH. Entra a pas punto sesaech punto gob punto mx, o escanea el código QR, e ingresa con tu correo institucional. Estamos para ayudarte."
+    }
+  ]
+}

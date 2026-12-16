@@ -32,7 +32,7 @@ def componer(img: Image.Image, ancho: int, alto: int, fondo_difuminado: bool,
     Devuelve (lienzo, offset_x, offset_y, ancho_escalado, alto_escalado).
     """
     img = img.convert("RGB")
-    util = ancho * (1 - reservar_derecha)
+    util = ancho * (1 - reservar_derecha - (0.05 if reservar_derecha else 0))
     escala = min(util / img.width, alto * (0.9 if reservar_derecha else 1) / img.height)
     copia = img.resize((round(img.width * escala), round(img.height * escala)), Image.LANCZOS)
 

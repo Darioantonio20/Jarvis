@@ -15,7 +15,19 @@ import asyncio
 import subprocess
 from pathlib import Path
 
+import ssl
 import edge_tts
+
+# La red del gobierno (firewall chiapas.gob.mx) inspecciona HTTPS con su propio
+# certificado. Si existe certs/red_chiapas_gob_mx.pem, se acepta SOLO para edge-tts.
+CERT_RED = Path(__file__).resolve().parent.parent / "certs" / "red_chiapas_gob_mx.pem"
+if CERT_RED.exists():
+    try:
+        from edge_tts import network as _red
+        _red.SSL_CTX.load_verify_locations(str(CERT_RED))
+        _red.SSL_CTX.verify_flags &= ~ssl.VERIFY_X509_STRICT
+    except Exception:
+        pass
 
 
 VOCES_MASCULINAS = ("Jorge", "Gerardo", "Liberto", "Alvaro", "Raul", "Pablo")
@@ -44,13 +56,21 @@ def sintetizar_windows(texto: str, ruta_salida: Path, voz: str = "") -> None:
 
 
 async def sintetizar_slide(texto: str, voz: str, ruta_salida: Path) -> None:
-    try:
-        communicate = edge_tts.Communicate(texto, voz)
-        await communicate.save(str(ruta_salida))
-    except Exception as e:
-        ruta_salida.unlink(missing_ok=True)
-        print(f"    edge-tts fallo ({type(e).__name__}); usando voz de Windows")
-        sintetizar_windows(texto, ruta_salida, voz)
+    # Microsoft corta a veces peticiones seguidas: se reintenta antes de usar Windows
+    error = None
+    for intento in range(4):
+        try:
+            await edge_tts.Communicate(texto, voz).save(str(ruta_salida))
+            await asyncio.sleep(1.5)
+            return
+        except Exception as e:
+            error = e
+            ruta_salida.unlink(missing_ok=True)
+            if "Certificate" in type(e).__name__:
+                break   # sin conexion segura no tiene caso reintentar
+            await asyncio.sleep(4 + 4 * intento)
+    print(f"    edge-tts fallo ({type(error).__name__}); usando voz de Windows")
+    sintetizar_windows(texto, ruta_salida, voz)
 
 
 def generar_voz(nombre_curso: str) -> None:

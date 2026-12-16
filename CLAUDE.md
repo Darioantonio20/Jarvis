@@ -84,9 +84,17 @@ el archivo que dice `VERTICAL` para `--formato movil` y `HORIZONTAL` para deskto
 Se agrega solo; para omitirlo usar `--sin-cierre`.
 
 ## Voces
-- `voz` en guion.json: `es-MX-DaliaNeural` (mujer) o `es-MX-JorgeNeural` (hombre).
-- Si edge-tts no conecta (en la red de la oficina falla el certificado SSL), se usa
-  la voz de Windows equivalente: Raul (hombre) o Sabina (mujer), via `scripts/tts_windows.ps1`.
+- `voz` en guion.json (edge-tts, voces neuronales naturales):
+  - `en-US-AndrewMultilingualNeural` (hombre, la mas natural; habla espanol)
+  - `es-US-AlonsoNeural` (hombre, latino neutro) / `es-MX-JorgeNeural` (hombre, Mexico)
+  - `es-MX-DaliaNeural` (mujer, Mexico)
+- La red de la oficina (firewall chiapas.gob.mx) inspecciona HTTPS: `generar_voz.py` acepta
+  `certs/red_chiapas_gob_mx.pem` SOLO para edge-tts. Para pip usar `--cert` con certifi + ese .pem.
+- Microsoft a veces corta peticiones seguidas: se reintenta 4 veces y, si falla, se usa la voz
+  de Windows (Raul hombre / Sabina mujer, `scripts/tts_windows.ps1`), que suena robotica.
+- Nombres que la voz pronuncia mal: escribirlos como suenan (ej. "Johana" -> "Yoana").
+- Audio grabado por una persona: un archivo por diapositiva en `audio/01.mp3, 02.mp3...`;
+  si ya existen, Jarvis no genera voz y usa la grabacion.
 
 ## Presentaciones .pptx
 Para hacer videos desde un PowerPoint: exportar diapositivas a PNG 1920x1080 y su texto
