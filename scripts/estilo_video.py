@@ -220,6 +220,10 @@ def buscar_clip_cierre(formato: str):
     return None
 
 
+# segundos en negro al inicio del clip antes de que aparezca la firma
+RECORTE_INICIO_CIERRE = 1.0
+
+
 def agregar_cierre(video: Path, clip: Path, ancho: int, alto: int) -> None:
     """Pega el clip al final del video, ajustado al mismo tamano, fps y audio."""
     temporal = video.with_name(video.stem + "_tmpcierre.mp4")
@@ -230,7 +234,7 @@ def agregar_cierre(video: Path, clip: Path, ancho: int, alto: int) -> None:
               f"[0:a]{norm_a}[a0];[1:a]{norm_a}[a1];"
               f"[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]")
     r = subprocess.run(
-        ["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(clip),
+        ["ffmpeg", "-y", "-v", "error", "-i", str(video), "-ss", str(RECORTE_INICIO_CIERRE), "-i", str(clip),
          "-filter_complex", filtro, "-map", "[v]", "-map", "[a]",
          "-c:v", "libx264", "-preset", "medium", "-crf", "20",
          "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(temporal)],

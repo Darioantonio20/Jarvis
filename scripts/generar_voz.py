@@ -55,12 +55,12 @@ def sintetizar_windows(texto: str, ruta_salida: Path, voz: str = "") -> None:
         ruta_txt.unlink(missing_ok=True)
 
 
-async def sintetizar_slide(texto: str, voz: str, ruta_salida: Path) -> None:
+async def sintetizar_slide(texto: str, voz: str, ruta_salida: Path, velocidad: str = "+0%") -> None:
     # Microsoft corta a veces peticiones seguidas: se reintenta antes de usar Windows
     error = None
     for intento in range(4):
         try:
-            await edge_tts.Communicate(texto, voz).save(str(ruta_salida))
+            await edge_tts.Communicate(texto, voz, rate=velocidad).save(str(ruta_salida))
             await asyncio.sleep(1.5)
             return
         except Exception as e:
@@ -98,7 +98,8 @@ def generar_voz(nombre_curso: str) -> None:
                 continue
 
             print(f"  Sintetizando slide {i}/{len(slides)}: {ruta_audio.name}...")
-            await sintetizar_slide(slide["texto"], voz, ruta_audio)
+            await sintetizar_slide(slide["texto"], voz, ruta_audio,
+                                   slide.get("velocidad", guion.get("velocidad", "+0%")))
             print(f"    OK guardado")
 
     asyncio.run(procesar_todos())

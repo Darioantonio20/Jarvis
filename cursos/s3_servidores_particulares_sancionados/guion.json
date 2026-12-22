@@ -1,0 +1,27 @@
+{
+  "curso": "s3_servidores_particulares_sancionados",
+  "contexto": "Video informativo sobre el S3 (servidores publicos y particulares sancionados) del Sistema Electronico Estatal de Chiapas: que es, tipos de registro, ejemplo y donde se registra.",
+  "voz": "en-US-BrianMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que en Chiapas se registran las personas servidoras públicas y los particulares que han sido sancionados? Te presentamos el ese tres: Servidores públicos y particulares sancionados."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El ese tres es el módulo del Sistema Electrónico Estatal donde se registran las sanciones impuestas por faltas administrativas en Chiapas. Incluye a personas servidoras públicas, sancionadas por faltas graves o no graves, y a particulares, que pueden ser personas físicas o morales. Cada sanción se registra con su número de expediente."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "En el ese tres hay cuatro tipos de registro. Primero, faltas graves, y segundo, faltas no graves: los dos son para servidores públicos sancionados. Tercero, persona física, para particulares sancionados. Y cuarto, persona moral, para empresas sancionadas, con su razón social, erre efe ce y domicilio."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Veamos un ejemplo. Luis da clic en Nuevo Registro, elige el tipo de falta o de persona, y escribe el número de expediente. Después captura los datos de la persona, su empleo, el procedimiento, las faltas cometidas y la resolución sancionatoria. Por último, marca la sanción: destitución, inhabilitación, sanción económica u otra, y da clic en Guardar Expediente."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Dónde se registra esta información? En el módulo ese tres de la plataforma Conecta, de la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas. Entra a conecta, punto, sesaech, punto, góp, punto, eme equis, o escanea el código QR, ingresa con tu usuario y registra las sanciones de tu institución."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "curso": "s2_servidores_contrataciones",
+  "contexto": "Video informativo sobre el S2 (servidores publicos que intervienen en contrataciones) del Sistema Electronico Estatal de Chiapas: que es, apartados del registro, ejemplo y donde se registra.",
+  "voz": "en-US-BrianMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que en Chiapas se registran las personas servidoras públicas que intervienen en contrataciones públicas? Te presentamos el ese dos: Servidores públicos en contrataciones."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El ese dos es el sistema web del Sistema Electrónico Estatal donde se registran las personas servidoras públicas que intervienen en procedimientos de contratación pública en Chiapas. Muestra quién es cada persona, qué puesto ocupa y quién es su superior inmediato. También indica en qué procedimientos participa: contrataciones, concesiones, enajenación de bienes y avalúos. Así se sabe quién participa en cada contratación pública."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "El registro se divide en cuatro apartados. Primero, los datos personales: nombre, apellidos, género, CURP y erre efe ce. Segundo, los datos del empleo: puesto, sujeto obligado, ramo, tipo de área y tipo de procedimiento. Tercero, los datos del superior inmediato, es decir, de quien supervisa a esa persona. Y cuarto, las observaciones, para agregar notas o aclaraciones."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Veamos un ejemplo. Luis es enlace de su dependencia. Entra al ese dos, elige el sujeto obligado y da clic en Nuevo Registro. Después captura los datos de Ana, que trabaja en el área contratante: su empleo, su superior inmediato y las observaciones. Al terminar, da clic en Guardar. El registro queda activo, y se puede buscar por nombre o por puesto."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Dónde se registra esta información? En la plataforma Conecta, de la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas. Entra a conecta, punto, sesaech, punto, góp, punto, eme equis, o escanea el código QR, ingresa con tu usuario y registra a las personas servidoras públicas de tu institución."
+    }
+  ]
+}

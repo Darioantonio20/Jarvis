@@ -1,7 +1,7 @@
 {
   "curso": "pas_asistencia_soporte",
   "contexto": "Video del PAS (Plataforma de Asistencia y Soporte) de la SESAECH: que es, como entrar, como levantar un ticket, sus cuatro estados y donde pedir soporte.",
-  "voz": "en-US-AndrewMultilingualNeural",
+  "voz": "en-US-BrianMultilingualNeural",
   "slides": [
     {
       "imagen": "01.png",
@@ -13,7 +13,7 @@
     },
     {
       "imagen": "03.png",
-      "texto": "Para comenzar, entra a pas punto sesaech punto gob punto mx e inicia sesión con tu correo institucional y la contraseña que te llegó por correo. La primera vez, el sistema te pedirá completar tus datos y cambiar tu contraseña por una personal y segura."
+      "texto": "Para comenzar, entra a pas, punto, sesaech, punto, góp, punto, eme equis e inicia sesión con tu correo institucional y la contraseña que te llegó por correo. La primera vez, el sistema te pedirá completar tus datos y cambiar tu contraseña por una personal y segura."
     },
     {
       "imagen": "04.png",
@@ -25,7 +25,7 @@
     },
     {
       "imagen": "06.png",
-      "texto": "Da clic en Nuevo ticket. Elige el área o departamento al que va dirigida tu solicitud, escribe un asunto claro, por ejemplo: la impresora no enciende, y selecciona la prioridad: baja, media, alta o crítica, según la urgencia."
+      "texto": "Da clic en Nuevo ticket. Elige el área o departamento en el que te encuentras, para hacer la solicitud a la Dirección de Sistemas Electrónicos y Plataforma Digital. Escribe un asunto claro, por ejemplo: la impresora no enciende, y selecciona la prioridad: baja, media, alta o crítica, según la urgencia."
     },
     {
       "imagen": "07.png",
@@ -57,7 +57,8 @@
     },
     {
       "imagen": "14.png",
-      "texto": "¿Dónde puedes pedir soporte? En el PAS de la SESAECH. Entra a pas punto sesaech punto gob punto mx, o escanea el código QR, e ingresa con tu correo institucional. Estamos para ayudarte."
+      "texto": "¿Dónde puedes pedir soporte? En el PAS de la Secretaría Ejecutiva del Sistema Anticorrupción del Estado de Chiapas. Entra a pas, punto, sesaech, punto, góp, punto, eme equis, o escanea el código QR, e ingresa con tu correo institucional. Estamos para ayudarte.",
+      "velocidad": "-10%"
     }
   ]
 }

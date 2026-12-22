@@ -1,7 +1,7 @@
 {
   "curso": "s1_consulta_ciudadana",
   "contexto": "Video informativo sobre el S1 (declaraciones patrimoniales y de intereses) del Sistema Electronico Estatal de Chiapas: que es, las tres herramientas para presentar declaraciones y donde consultar la informacion publica.",
-  "voz": "en-US-AndrewMultilingualNeural",
+  "voz": "en-US-BrianMultilingualNeural",
   "slides": [
     {
       "imagen": "01.png",

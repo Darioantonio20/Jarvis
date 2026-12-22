@@ -84,6 +84,10 @@ el archivo que dice `VERTICAL` para `--formato movil` y `HORIZONTAL` para deskto
 Se agrega solo; para omitirlo usar `--sin-cierre`.
 
 ## Voces
+- Catalogo con muestra de cada voz: `voces/catalogo.html` (51 voces). Se regenera con
+  `python scripts/generar_muestras_voz.py`.
+- `velocidad` opcional en guion.json (general o por slide), ej. `"-10%"`.
+- Escribir como suena lo que la voz lee mal: "gob" -> "góp", "mx" -> "eme equis", "S2" -> "ese dos", "RFC" -> "erre efe ce".
 - `voz` en guion.json (edge-tts, voces neuronales naturales):
   - `en-US-AndrewMultilingualNeural` (hombre, la mas natural; habla espanol)
   - `es-US-AlonsoNeural` (hombre, latino neutro) / `es-MX-JorgeNeural` (hombre, Mexico)

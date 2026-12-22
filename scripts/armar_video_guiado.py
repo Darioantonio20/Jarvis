@@ -302,6 +302,8 @@ def armar_video_guiado(nombre_curso: str, formato: str = "desktop",
             "-c:a", "aac", "-b:a", "128k",
             "-movflags", "+faststart",
             "-pix_fmt", "yuv420p",
+            # el video termina justo cuando termina la voz (sin imagen sobrante)
+            "-t", f"{sum(obtener_duracion_audio(a) for a in audios):.3f}",
             "-r", "25",
             ruta_salida.resolve().as_posix(),
         ]
