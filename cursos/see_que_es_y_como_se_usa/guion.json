@@ -1,0 +1,87 @@
+{
+  "curso": "see_que_es_y_como_se_usa",
+  "contexto": "Video ciudadano: que es el Sistema Electronico Estatal de Chiapas (see.sesaech.gob.mx), para que sirve cada sistema y donde dar clic para ver los datos.",
+  "voz": "en-US-BrianMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¡Hola! ¿Sabías que cualquier persona puede consultar información pública sobre quienes trabajan en el gobierno de Chiapas? Eso es el Sistema Electrónico Estatal: una página de internet, abierta a la ciudadanía, que reúne información para prevenir y combatir la corrupción. En este video te explico para qué sirve cada parte, y dónde dar clic para ver los datos."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "Para entrar, escribe en tu navegador: see, punto, sesaech, punto, góp, punto, eme equis. Esta es la pantalla de inicio. Arriba a la derecha está el menú, con cuatro opciones: Inicio, SEE Chiapas, Interconexión y Contáctanos. Para consultar no necesitas usuario ni contraseña: el botón Iniciar Sesión no lo vas a ocupar. Ahora baja un poco en la página."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "Aquí están los sistemas. Cada recuadro es una puerta a un tema distinto. El sistema uno es sobre las declaraciones patrimoniales y de intereses. El sistema dos, sobre quienes participan en las contrataciones públicas. Y el sistema tres, sobre las personas y empresas sancionadas. Los sistemas cuatro, cinco y seis, de fiscalización, denuncias y contratos, aparecen como información, pero por ahora no se pueden abrir desde aquí."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Al dar clic en el sistema uno se abre esta pantalla. Fíjate en estas pestañas, porque los tres sistemas funcionan igual. Información General te explica de qué trata el sistema. El Buscador sirve para encontrar a una persona o una institución en particular. Y el Visor de Datos te muestra gráficas, para ver cómo está todo de manera general."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "Empecemos con el buscador del sistema uno. Aquí puedes escribir el nombre y los apellidos de la persona servidora pública. También puedes buscar por el nombre de la institución, o por el cargo. No tienes que llenar todo: con un solo dato es suficiente. Cuando termines, da clic en el botón azul que dice Buscar."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "Abajo aparece la lista de resultados, con la fecha, el nombre, la institución y el cargo. En este video difuminamos los nombres, por respeto a las personas. Para ver más, da clic sobre el renglón que te interesa."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "Así se abre la declaración completa. Arriba eliges entre situación patrimonial, que son los bienes e ingresos, e intereses, que son los vínculos que podrían generar un conflicto. A la izquierda están los apartados: datos generales, empleo, experiencia laboral, ingresos y más. Los datos privados, como la CURP, aparecen como No público, porque están protegidos."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "¿Y si no buscas a nadie en especial, y solo quieres saber cómo está todo? Entonces da clic en Visor de Datos. Primero te dice cuántas declaraciones hay registradas en total. Esta gráfica muestra cuántas son del ámbito federal, estatal y municipal. Y esta otra, el nivel escolar de quienes declararon. Entre más larga es la barra, más registros hay."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "Pasemos al sistema dos. Aquí encuentras a las personas servidoras públicas que participan cuando el gobierno compra, contrata, o da permisos y concesiones. Puedes buscar por nombre, o por institución. También puedes marcar el tipo de procedimiento, por ejemplo, contrataciones públicas. Después, da clic en Buscar."
+    },
+    {
+      "imagen": "10.png",
+      "texto": "Igual que antes, sale una lista con el nombre, la institución, el puesto y el procedimiento. Si das clic en un renglón, se despliega ahí mismo más información, como el año, el tipo de área y su nivel de responsabilidad en el proceso."
+    },
+    {
+      "imagen": "11.png",
+      "texto": "En el Visor de Datos del sistema dos hay tres gráficas. Una por tipo de procedimiento. Otra por año. Y otra con las diez instituciones que tienen más personas registradas. Así sabes, de un vistazo, dónde hay más gente participando en contrataciones."
+    },
+    {
+      "imagen": "12.png",
+      "texto": "Ahora el sistema tres: personas servidoras públicas y particulares sancionados. Un particular es una persona o empresa que no trabaja en el gobierno, por ejemplo, un proveedor. Por eso aquí hay dos buscadores: uno para servidores públicos, y otro para particulares. Y también hay dos visores de datos, uno para cada caso."
+    },
+    {
+      "imagen": "13.png",
+      "texto": "En este buscador eliges el tipo de falta. Escribes el nombre, o la institución. Y si quieres, filtras por la falta cometida o por el tipo de sanción, como inhabilitación o destitución. Das clic en Buscar, y después en el renglón que quieras, para ver el detalle de la sanción. ¿Para qué te sirve? Por ejemplo, para revisar si alguien está inhabilitado antes de contratarlo."
+    },
+    {
+      "imagen": "14.png",
+      "texto": "El buscador de particulares funciona igual. Solo que primero eliges si es persona física, es decir, un individuo, o persona moral, que es una empresa. Escribes el nombre, y das clic en Buscar."
+    },
+    {
+      "imagen": "15.png",
+      "texto": "Y en los visores del sistema tres ves el panorama completo. Qué tipo de sanciones hay. Cuántas se resolvieron cada año. Y en qué instituciones se cometieron más faltas."
+    },
+    {
+      "imagen": "16.png",
+      "texto": "Además de los sistemas, el menú tiene otras opciones. En SEE Chiapas encuentras qué es el sistema, sus objetivos, sus beneficios y su fundamento legal. Todo está en la lista de la izquierda: solo da clic en el tema que quieras leer."
+    },
+    {
+      "imagen": "17.png",
+      "texto": "En Interconexión puedes ver cómo se conectan las instituciones para compartir sus datos. Y cuáles ya están conectadas: del poder ejecutivo, legislativo y judicial, los órganos autónomos y los municipios."
+    },
+    {
+      "imagen": "18.png",
+      "texto": "¿Tienes una duda? En Contáctanos puedes escribir tu nombre, tu correo, tu teléfono y tu comentario. Luego das clic en Enviar."
+    },
+    {
+      "imagen": "19.png",
+      "texto": "Repasemos. Si buscas a alguien en particular, entra al Buscador. Si quieres ver cómo está todo en general, entra al Visor de Datos. El sistema uno te dice qué declararon. El sistema dos, quién participa en las contrataciones. Y el sistema tres, quién fue sancionado."
+    },
+    {
+      "imagen": "20.png",
+      "texto": "Ahora ya sabes para qué sirve y dónde dar clic. Entra a see, punto, sesaech, punto, góp, punto, eme equis, y consulta tú también. La transparencia es tarea de todos. ¡Gracias por ver este video!"
+    }
+  ]
+}

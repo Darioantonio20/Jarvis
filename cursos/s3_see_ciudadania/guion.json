@@ -1,0 +1,47 @@
+{
+  "curso": "s3_see_ciudadania",
+  "contexto": "S3 para la ciudadania: que es y donde ver a servidores publicos y particulares sancionados en see.sesaech.gob.mx",
+  "voz": "en-US-BrianMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que puedes consultar qué personas servidoras públicas y qué empresas han sido sancionadas en Chiapas? Te presentamos el sistema tres: Servidores públicos y particulares sancionados."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El sistema tres reúne las sanciones, es decir, los castigos que se ponen a quien no cumple las reglas del servicio público. Hay de dos tipos: a quienes trabajan en el gobierno, y a particulares, que son personas o empresas que no trabajan en el gobierno, por ejemplo, un proveedor."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "La información se organiza en cuatro grupos. Faltas graves y faltas no graves, para quienes trabajan en el gobierno. Persona física, que es un individuo. Y persona moral, que quiere decir una empresa u organización."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "¿De dónde sale esta información? La institución abre un expediente, anota qué falta se cometió, y registra la sanción. Puede ser perder el empleo, no poder trabajar en el gobierno por un tiempo, o pagar una multa."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Y dónde lo ves tú? En el Sistema Electrónico Estatal. Entra a see, punto, sesaech, punto, góp, punto, eme equis, y baja un poco en la página. Da clic en el recuadro que dice Sistema tres."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "Aquí hay dos buscadores: uno para quienes trabajan en el gobierno, y otro para particulares. Y dos visores de datos, que son las gráficas."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "Entra al buscador que necesites y elige el tipo de falta. Escribe el nombre de la persona, o la institución. Da clic en Buscar. Abajo sale la lista, y si das clic en un renglón, ves el detalle de la sanción."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "Para buscar una empresa, usa el buscador de particulares, elige Persona moral, y da clic en Buscar."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "¿Solo quieres saber cómo está todo en general? Da clic en Visor de Datos. Ahí ves qué tipo de sanciones hay, cuántas por año, y en qué instituciones hubo más."
+    },
+    {
+      "imagen": "10.png",
+      "texto": "Recuerda: entra a see, punto, sesaech, punto, góp, punto, eme equis, o escanea el código QR. Elige Sistema tres, y consulta. Es gratis, y no necesitas usuario ni contraseña."
+    }
+  ]
+}

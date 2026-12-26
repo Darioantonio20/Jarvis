@@ -1,0 +1,43 @@
+{
+  "curso": "s2_see_ciudadania",
+  "contexto": "S2 para la ciudadania: que es y donde ver a las personas servidoras publicas que participan en contrataciones en see.sesaech.gob.mx",
+  "voz": "en-US-BrianMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que puedes consultar quién participa cuando el gobierno de Chiapas compra o contrata algo? Te presentamos el sistema dos: Servidores públicos en contrataciones."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El sistema dos reúne a las personas servidoras públicas que participan en esos procesos. Te dice quién es cada una, qué puesto tiene y quién es su jefe o jefa. También te dice en qué participa: en las compras y contratos del gobierno, en dar permisos, en la venta de bienes que el gobierno ya no usa, o en calcular cuánto vale un bien."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "¿De dónde sale esta información? Cada institución registra a su personal en cuatro partes: sus datos personales, los datos de su empleo, quién es su superior, y las observaciones, por si hay algo que aclarar."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Por ejemplo, Luis trabaja en una institución y registra a Ana, que está en el área de compras. Captura su empleo y quién es su superior, y guarda. Así, después tú puedes consultarlo."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Y dónde lo ves tú? En el Sistema Electrónico Estatal. Entra a see, punto, sesaech, punto, góp, punto, eme equis, y baja un poco en la página. Da clic en el recuadro que dice Sistema dos."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "Ahora da clic en la pestaña Buscador. Escribe el nombre de la persona, o el nombre de la institución. Con un solo dato es suficiente. Y da clic en el botón azul que dice Buscar."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "Sale una lista con la institución, el puesto y en qué participa cada persona. Aquí difuminamos los nombres, por respeto. Si das clic en un renglón, se abre ahí mismo más información."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "¿Solo quieres saber cómo está todo en general? Da clic en la pestaña Visor de Datos. Ahí ves cuántas personas hay por tipo de trámite, cuántas por año, y qué instituciones tienen más personas registradas."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "Recuerda: entra a see, punto, sesaech, punto, góp, punto, eme equis, o escanea el código QR. Elige Sistema dos, y consulta. Es gratis, y no necesitas usuario ni contraseña."
+    }
+  ]
+}

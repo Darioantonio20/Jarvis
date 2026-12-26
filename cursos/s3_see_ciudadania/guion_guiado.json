@@ -1,0 +1,167 @@
+{
+  "curso": "s3_see_ciudadania",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "02.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "03.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "04.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "05.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 0.7593582887700535
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.24064171122994651,
+          "x_pct": 0.651953125,
+          "y_pct": 0.38003472222222223,
+          "w_pct": 0.28984375,
+          "h_pct": 0.25277777777777777
+        }
+      ]
+    },
+    {
+      "imagen": "06.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.6715328467153284,
+          "x_pct": 0.250537109375,
+          "y_pct": 0.4127604166666667,
+          "w_pct": 0.35029296875,
+          "h_pct": 0.12638888888888888
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.3284671532846715,
+          "x_pct": 0.591455078125,
+          "y_pct": 0.4127604166666667,
+          "w_pct": 0.35029296875,
+          "h_pct": 0.12638888888888888
+        }
+      ]
+    },
+    {
+      "imagen": "07.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.2780487804878049,
+          "x_pct": 0.087890625,
+          "y_pct": 0.4801215277777778,
+          "w_pct": 0.1948486328125,
+          "h_pct": 0.04583333333333333
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.24390243902439024,
+          "x_pct": 0.085546875,
+          "y_pct": 0.5360243055555556,
+          "w_pct": 0.82890625,
+          "h_pct": 0.12916666666666668
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.47804878048780486,
+          "x_pct": 0.841650390625,
+          "y_pct": 0.8658854166666666,
+          "w_pct": 0.072802734375,
+          "h_pct": 0.06319444444444444
+        }
+      ]
+    },
+    {
+      "imagen": "08.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.7959183673469388,
+          "x_pct": 0.087890625,
+          "y_pct": 0.4801215277777778,
+          "w_pct": 0.19017333984375,
+          "h_pct": 0.04583333333333333
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.20408163265306123,
+          "x_pct": 0.841650390625,
+          "y_pct": 0.7339409722222222,
+          "w_pct": 0.072802734375,
+          "h_pct": 0.06319444444444444
+        }
+      ]
+    },
+    {
+      "imagen": "09.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.6923076923076923,
+          "x_pct": 0.07734375,
+          "y_pct": 0.18580729166666668,
+          "w_pct": 0.42734375,
+          "h_pct": 0.5219401041666667
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.10256410256410256,
+          "x_pct": 0.4953125,
+          "y_pct": 0.18580729166666668,
+          "w_pct": 0.42734375,
+          "h_pct": 0.5219401041666667
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.20512820512820512,
+          "x_pct": 0.07734375,
+          "y_pct": 0.7202473958333333,
+          "w_pct": 0.8453125,
+          "h_pct": 0.2741970486111111
+        }
+      ]
+    },
+    {
+      "imagen": "10.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    }
+  ]
+}

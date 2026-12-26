@@ -1,0 +1,146 @@
+{
+  "curso": "s2_see_ciudadania",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "02.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "03.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "04.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    },
+    {
+      "imagen": "05.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 0.7634408602150538
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.23655913978494625,
+          "x_pct": 0.355078125,
+          "y_pct": 0.38003472222222223,
+          "w_pct": 0.28984375,
+          "h_pct": 0.25277777777777777
+        }
+      ]
+    },
+    {
+      "imagen": "06.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "x_pct": 0.254,
+          "y_pct": 0.182,
+          "w_pct": 0.173,
+          "h_pct": 0.092,
+          "duracion_relativa": 0.21142857142857144
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.5428571428571428,
+          "x_pct": 0.085546875,
+          "y_pct": 0.4092881944444444,
+          "w_pct": 0.82890625,
+          "h_pct": 0.12916666666666668
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.24571428571428572,
+          "x_pct": 0.78253173828125,
+          "y_pct": 0.83046875,
+          "w_pct": 0.072802734375,
+          "h_pct": 0.06319444444444444
+        }
+      ]
+    },
+    {
+      "imagen": "07.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.6629834254143646,
+          "x_pct": 0.086328125,
+          "y_pct": 0.2896918402777778,
+          "w_pct": 0.82734375,
+          "h_pct": 0.22230902777777778
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.3370165745856354,
+          "x_pct": 0.086328125,
+          "y_pct": 0.4953342013888889,
+          "w_pct": 0.82734375,
+          "h_pct": 0.2125
+        }
+      ]
+    },
+    {
+      "imagen": "08.png",
+      "secuencias": [
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.6633663366336634,
+          "x_pct": 0.07734375,
+          "y_pct": 0.18678385416666668,
+          "w_pct": 0.42734375,
+          "h_pct": 0.5219401041666667
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.07920792079207921,
+          "x_pct": 0.4953125,
+          "y_pct": 0.18678385416666668,
+          "w_pct": 0.42734375,
+          "h_pct": 0.5219401041666667
+        },
+        {
+          "tipo": "recuadro",
+          "duracion_relativa": 0.25742574257425743,
+          "x_pct": 0.07734375,
+          "y_pct": 0.7212239583333333,
+          "w_pct": 0.8453125,
+          "h_pct": 0.2732204861111111
+        }
+      ]
+    },
+    {
+      "imagen": "09.png",
+      "secuencias": [
+        {
+          "tipo": "full",
+          "duracion_relativa": 1.0
+        }
+      ]
+    }
+  ]
+}

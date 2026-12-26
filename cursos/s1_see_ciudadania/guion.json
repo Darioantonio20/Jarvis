@@ -1,0 +1,47 @@
+{
+  "curso": "s1_see_ciudadania",
+  "contexto": "S1 para la ciudadania: que es y donde ver las declaraciones patrimoniales y de intereses en see.sesaech.gob.mx",
+  "voz": "en-US-BrianMultilingualNeural",
+  "slides": [
+    {
+      "imagen": "01.png",
+      "texto": "¿Sabías que cualquier persona puede consultar lo que declaran las personas servidoras públicas de Chiapas? Te presentamos el sistema uno: Declaraciones patrimoniales y de intereses."
+    },
+    {
+      "imagen": "02.png",
+      "texto": "El sistema uno reúne las declaraciones de quienes trabajan en el gobierno. Patrimonio quiere decir lo que la persona tiene y lo que gana: por ejemplo, su casa, su coche y su sueldo. Intereses son sus negocios o relaciones que podrían influir en su trabajo. Solo se muestra la información que puede hacerse pública."
+    },
+    {
+      "imagen": "03.png",
+      "texto": "¿De dónde sale esta información? La entregan las propias personas servidoras públicas, con estas herramientas: una para llenar la declaración, otra para firmarla y enviarla, y otra para que el municipio la revise."
+    },
+    {
+      "imagen": "04.png",
+      "texto": "Por ejemplo, Ana empieza a trabajar en un ayuntamiento. Llena su declaración, la firma y la envía. El ayuntamiento la revisa y la manda a la Secretaría Anticorrupción. Así, después tú la puedes consultar."
+    },
+    {
+      "imagen": "05.png",
+      "texto": "¿Y dónde la ves tú? En el Sistema Electrónico Estatal. Entra a see, punto, sesaech, punto, góp, punto, eme equis, y baja un poco en la página. Da clic en el recuadro que dice Sistema uno."
+    },
+    {
+      "imagen": "06.png",
+      "texto": "Ahora da clic en la pestaña Buscador. Escribe el nombre de la persona. Con un solo dato es suficiente. También puedes escribir la institución donde trabaja. Y da clic en el botón azul que dice Buscar."
+    },
+    {
+      "imagen": "07.png",
+      "texto": "Abajo sale la lista de resultados. Aquí difuminamos los nombres, por respeto a las personas. Da clic en el renglón que te interesa, para abrir la declaración."
+    },
+    {
+      "imagen": "08.png",
+      "texto": "Aquí ves la situación patrimonial y los intereses. A la izquierda eliges el tema: empleo, experiencia, ingresos y más. Los datos privados no se muestran."
+    },
+    {
+      "imagen": "09.png",
+      "texto": "¿Solo quieres saber cómo está todo en general? Da clic en la pestaña Visor de Datos. Ahí ves el total de declaraciones, cuántas son de cada nivel de gobierno, y qué estudios tienen quienes declararon."
+    },
+    {
+      "imagen": "10.png",
+      "texto": "Recuerda: entra a see, punto, sesaech, punto, góp, punto, eme equis, o escanea el código QR. Elige Sistema uno, y consulta. Es gratis, y no necesitas usuario ni contraseña."
+    }
+  ]
+}
